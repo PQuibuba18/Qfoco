@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>QFoco</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>QFoco</h1>
+    <p id="dailyQuote"></p>
+  </header>
+
+  <main class="container">
+
+    <section class="card">
+      <h2>⏱ Pomodoro</h2>
+      <div id="pomodoroDisplay">25:00</div>
+      <div class="buttons">
+        <button onclick="startPomodoro()">Iniciar</button>
+        <button onclick="pausePomodoro()">Pausar</button>
+        <button onclick="resetPomodoro()">Resetar</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>⏳ Cronômetro</h2>
+      <div id="stopwatchDisplay">00:00:00</div>
+      <div class="buttons">
+        <button onclick="startStopwatch()">Iniciar</button>
+        <button onclick="pauseStopwatch()">Pausar</button>
+        <button onclick="resetStopwatch()">Resetar</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>📂 Projetos</h2>
+      <input id="projectInput" placeholder="Novo projeto" />
+      <button onclick="addProject()">Adicionar</button>
+      <ul id="projectList"></ul>
+    </section>
+
+    <section class="card">
+      <h2>✅ Tarefas</h2>
+      <input id="taskInput" placeholder="Nova tarefa" />
+      <input type="time" id="taskTime" />
+      <select id="taskProject"></select>
+      <button onclick="addTask()">Adicionar</button>
+      <ul id="taskList"></ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <small>QFoco © 2026 — Disciplina gera liberdade</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+
+---
+
+# 4️⃣ Licença
+
+- **MIT License** é simples e permite uso pessoal, comercial e modificação, mantendo crédito.  
+- Você pode criar um arquivo `LICENSE` com o texto padrão MIT.
+
+---
+
+# 5️⃣ Git commands básicos
+
+```bash
+# Inicializar repositório
+git init
+
+# Adicionar arquivos
+git add .
+
+# Commit inicial
+git commit -m "Inicial: versão funcional do QFoco"
+
+# Criar repositório no GitHub manualmente, depois:
+git remote add origin https://github.com/seu-usuario/QFoco.git
+
+# Enviar para GitHub
+git branch -M main
+git push -u origin main
