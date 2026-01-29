@@ -32,4 +32,4 @@ QFoco é um aplicativo web de **produtividade e foco**, com tarefas, projetos, P
 
 1. Clone o repositório:
 ```bash
-git clone https://github.com/PQUIBUBA18/QFoco.git
+git clone https://github.com/PQuibuba18/QFoco.git

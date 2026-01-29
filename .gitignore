@@ -21,7 +21,7 @@ git add .
 git commit -m "Inicial: versão funcional do QFoco"
 
 # Criar repositório no GitHub manualmente, depois:
-git remote add origin https://github.com/seu-usuario/QFoco.git
+git remote add origin https://github.com/PQuibuba18/QFoco.git
 
 # Enviar para GitHub
 git branch -M main
